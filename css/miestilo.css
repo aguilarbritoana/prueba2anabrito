@@ -1,0 +1,120 @@
+body{
+    background-color: beige;
+}
+
+  
+.title_nav{
+    color: rgb(153, 150, 150);
+    font-size: 15px;
+}
+
+.nav_azul{
+    color: #124265; 
+    font-weight: 200;
+    font-size: 30px;
+}
+
+#conoce_universidad{
+    background-image: url(../img/fondoblanco.jpg);
+    padding-top: 130px;
+    padding-bottom: 130px;
+    background-repeat: no-repeat;
+    background-size:cover;
+    height: 600px;
+    text-align: center;
+}
+
+.title_h1{
+    color: #124265;
+    font-size: 60px;
+}
+
+
+
+.title_p{
+    color: rgb(136, 134, 134);
+    font-size: 25px;
+}
+
+.icono_about{
+    color: rgb(48, 139, 235);
+    font-size: 50px;
+}
+
+.title_h3{
+    color: #124265;
+    font-size: 80px;
+    
+}
+
+.about1{
+    color: rgb(136, 134, 134);
+    font-size: 17px;
+    
+}
+
+.iconitos{
+    color: rgb(48, 139, 235);
+    font-size: 18px; 
+}
+
+.aboutp{
+    color: rgb(136, 134, 134);
+    font-size: 15px;
+}
+
+
+#clientes{
+    background-color: rgb(233, 231, 231);
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#call_to_action{
+    background-color:  #2487ce;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+._call{
+    color: white;
+    font-size: 35px;
+}
+
+.icono_white{
+    color:white;
+    font-size: 50px; 
+}
+
+.p_white{
+    color: white;
+    font-size: 30px;
+}
+
+
+.p_white2{
+    color: white;
+    font-size: 15px;
+}
+.iconitos2{
+    background-color: rgb(196, 224, 255);
+    color: rgb(48, 139, 235);
+    font-size: 30px; 
+    padding: 10px;
+}
+
+.title_h3{
+    font-size:25px;
+    color: #07416a;
+    padding-left: 15px;
+}
+
+.info_p{
+    color: #2487ce;
+    padding-left: 15px;
+}
+
+.contact_titulo{
+    color: #07416a;
+    font-size: 40px;
+}
